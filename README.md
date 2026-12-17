@@ -1,8 +1,4 @@
-# ESP32 `libnet80211.a` Strong Symbol Patcher (Arduino IDE)
-
-Hassle-free Windows batch scripts to inspect and patch `libnet80211.a` directly inside your Arduino ESP32 core — **no manual toolchain commands, no copying library files around, and no PlatformIO required.**
-
-![ESP32 libnet80211 Patcher Preview](image.png)
+![ESP32 libnet80211 Patcher Preview](Screenshot%202026-12-17%20181602.png)
 
 ---
 
