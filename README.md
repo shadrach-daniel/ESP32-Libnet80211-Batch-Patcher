@@ -1,4 +1,4 @@
-![ESP32 libnet80211 Patcher Preview](Screenshot%202026-12-17%20181602.png)
+![ESP32 libnet80211 Patcher Preview](image.png)
 
 ---
 
