@@ -2,6 +2,14 @@
 
 Hassle-free Windows batch scripts to inspect and patch `libnet80211.a` directly inside your Arduino ESP32 core — **no manual toolchain commands, no copying library files around, and no PlatformIO required.**
 
+![ESP32 libnet80211 Patcher Preview](image.png)
+
+---
+
+# ESP32 `libnet80211.a` Strong Symbol Patcher (Arduino IDE)
+
+Hassle-free Windows batch scripts to inspect and patch `libnet80211.a` directly inside your Arduino ESP32 core — **no manual toolchain commands, no copying library files around, and no PlatformIO required.**
+
 Built for people who prefer coding in the **Arduino IDE** and are learning how ESP32 Wi-Fi / IEEE 802.11 raw frames work under the hood.
 
 ---
